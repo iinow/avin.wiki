@@ -1,8 +1,23 @@
-## **GET**
+# **GET**
 /img/
 
-> Request Parameters
-> avcode
+**Request Parameters**
 
-> example 
-> GET /img/?avcode=kavr 025
+avcode
+
+**example**
+
+GET /img/?avcode=kavr 025
+
+***
+/img/detail
+
+**Request Parameters**
+
+avcode
+
+**example**
+
+GET /img/detail?avcode=kavr 025
+
+***
